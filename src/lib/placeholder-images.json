@@ -1,0 +1,427 @@
+{
+  "placeholderImages": [
+    {
+      "id": "escadaria-selaron",
+      "description": "Decreto n° 25.273 de 19/4/2005. A escadaria da Rua Manoel Carneiro liga a Rua Joaquim Silva à Ladeira de Santa Teresa, e os trabalhos de azulejaria no local são da autoria do artista plástico Jorge Selarón.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1Kx5U4F3sB94VUOXJLjaCgz1gJjIGKbJf&sz=w1000",
+      "imageHint": "colorful stairs",
+      "name": "Escadaria Selarón",
+      "address": "Rua Joaquim Silva s/n e Ladeira de Santa Teresa s/n, Lapa/Santa Teresa, Rio de Janeiro – RJ",
+      "neighborhood": "Santa Teresa"
+    },
+    {
+      "id": "copacabana-palace",
+      "description": "Decreto nº 30.026 de 29/10/08. Primeiro dos grandes hotéis de praia do Brasil, o Copacabana Palace foi construído por iniciativa da família Guinle in 1923. O projeto do arquiteto francês Joseph Gire foi inspirado nos hotéis da Riviera Francesa.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1Upw2UCu_caHOSaQQMfT6GYCDu_M9b1n-&sz=w1000",
+      "imageHint": "historic hotel",
+      "name": "Copacabana Palace",
+      "address": "Avenida Atlântica, 1702, Copacabana, Rio de Janeiro – RJ",
+      "neighborhood": "Copacabana"
+    },
+    {
+      "id": "fabrica-nova-america",
+      "description": "Decreto n°40.695 de 01/10/2015. A antiga Companhia de Tecidos Nova América foi inaugurada em 1925. Tornou-se uma das maiores e mais tradicionais indústrias têxteis do país, hoje integrada à paisagem urbana de Del Castilho.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1lcp1nppSI9TFxBD__7-CKzs9A7CwUcA_&sz=w1000",
+      "imageHint": "industrial building",
+      "name": "Fábrica Nova América",
+      "address": "Avenida Pastor Martin Luther King Jr., 126, Del Castilho, Rio de Janeiro – RJ",
+      "neighborhood": "Del Castilho"
+    },
+    {
+      "id": "casa-granado",
+      "description": "Decreto nº 14.587 de 22/02/96. Projetado pelo arquiteto Ricardo Buffa em 1926, o prédio reúne características renascentistas e ecléticas, sendo um marco na arquitetura da Tijuca.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1iUdAsiu5sjoV7975tA_cLIbGVFt7Q2r0&sz=w1000",
+      "imageHint": "renaissance architecture",
+      "name": "Casa Granado (Tijuca)",
+      "address": "Rua Conde de Bonfim, 404, Tijuca, Rio de Janeiro – RJ",
+      "neighborhood": "Tijuca"
+    },
+    {
+      "id": "casa-do-estudante",
+      "description": "Decreto n°39.232 de 24/09/2014. Representante da linguagem Art Déco na paisagem carioca, o edifício possui alto valor arquitetônico e histórico para o movimento estudantil brasileiro.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1OvFEWzPdXGmv2LUpO1NiNeXt5hWW_QpW&sz=w1000",
+      "imageHint": "art deco",
+      "name": "Casa do Estudante do Brasil",
+      "address": "Avenida Rio Branco, 185, Centro, Rio de Janeiro – RJ",
+      "neighborhood": "Centro"
+    },
+    {
+      "id": "casa-das-canoas",
+      "description": "Lei nº 2.677 de 18/09/98. Projetada por Oscar Niemeyer em 1951 para sua própria residência, destaca-se pela integração radical entre construção e a Floresta da Tijuca.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=11gcSKo1TuN_x6wN3RRjEta_2N6ynAS9A&sz=w1000",
+      "imageHint": "modernist house",
+      "name": "Casa das Canoas",
+      "address": "Estrada da Canoa, 2310, São Conrado, Rio de Janeiro – RJ",
+      "neighborhood": "São Conrado"
+    },
+    {
+      "id": "hospital-nsra-dores",
+      "description": "Decreto n° 57.921 de 29/04/2026. Exemplar pioneiro da arquitetura hospitalar pavilhonar no Brasil, marco de higienismo e conforto ambiental no início do século XX.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1V698xeVcwr-qcdtYiFGWSy7dCl6Ybs0U&sz=w1000",
+      "imageHint": "historic hospital",
+      "name": "Hospital N. Sra. das Dores",
+      "address": "Rua Silva Gomes, 108, Cascadura, Rio de Janeiro – RJ",
+      "neighborhood": "Cascadura"
+    },
+    {
+      "id": "capela-sao-roque",
+      "description": "Decreto nº 17555 de 18/05/99. Construída em 1698, a capela é o coração espiritual da Ilha de Paquetá, guardando pinturas históricas do artista Pedro Bruno.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=13wZDguiKUb4FDeJmdN8qQinV8MOvjyXJ&sz=w1000",
+      "imageHint": "colonial chapel",
+      "name": "Capela de São Roque (Paquetá)",
+      "address": "Praia de São Roque s/n, Paquetá, Rio de Janeiro – RJ",
+      "neighborhood": "Paquetá"
+    },
+    {
+      "id": "relogio-mesbla",
+      "description": "Decreto Nº 24.682 de 29/09/04. Reproduz a torre com relógio da extinta loja Mesbla. Era parte da colônia de férias dos funcionários da empresa em Paquetá.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1APMEp4ABOEVR2vMoNfHszs50Wl2Ghij4&sz=w1000",
+      "imageHint": "clock tower",
+      "name": "Relógio da Mesbla (Paquetá)",
+      "address": "Praça Bom Jesus, Paquetá, Rio de Janeiro – RJ",
+      "neighborhood": "Paquetá"
+    },
+    {
+      "id": "cassino-urca",
+      "description": "Decreto 44.278 de 01/03/2018. Marco paisagístico da Urca, abrigou o Hotel Balneário, o Cassino da Urca e posteriormente a TV Tupi, sendo centro da vida social carioca.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1D91JUYj4vEQCf6OYVXEGFH89FaqCsAYq&sz=w1000",
+      "imageHint": "historic building",
+      "name": "Cassino da Urca",
+      "address": "Avenida João Luiz Alves, 13, Urca, Rio de Janeiro – RJ",
+      "neighborhood": "Urca"
+    },
+    {
+      "id": "palacete-seabra",
+      "description": "Decreto nº 14.089 de 31/07/95. Edifício de influência mourisca projetado em 1931 por Mario Vodret, com rica decoração em mármore italiano e afrescos.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=14kAkuXmSqJ2jbMqg5A88KaXJl5uY13q3&sz=w1000",
+      "imageHint": "residential palace",
+      "name": "Palacete Seabra",
+      "address": "Praia do Flamengo, 254, Flamengo, Rio de Janeiro – RJ",
+      "neighborhood": "Flamengo"
+    },
+    {
+      "id": "galeria-menescal",
+      "description": "Decreto nº 27.652 de 06/03/07. Centro comercial tradicional de Copacabana com relevos Art Déco e revestimentos em mármore, idealizada por Humberto Menescal.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1-z-U6u0ZqzpodacvlDFL3Fc2I8je0VQM&sz=w1000",
+      "imageHint": "shopping gallery",
+      "name": "Galeria Menescal",
+      "address": "Rua Siqueira Campos, 143, Copacabana, Rio de Janeiro – RJ",
+      "neighborhood": "Copacabana"
+    },
+    {
+      "id": "bairro-saavedra",
+      "description": "Decreto 34.433 de 13/09/2011. Vila residencial neocolonial de 1928, famosa por sua ambiência preservada e por ter sido lar de Clarice Lispector.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1SzYFt21-dVsXnl9fwLPnNohlluu2cYGs&sz=w1000",
+      "imageHint": "neocolonial village",
+      "name": "Bairro Saavedra (Catete)",
+      "address": "Região da Rua Marechal Francisco de Moura, Catete, Rio de Janeiro – RJ",
+      "neighborhood": "Catete"
+    },
+    {
+      "id": "castelo-valentim",
+      "description": "Decreto nº 9.586 de 27/08/90. Construção eclética com influência neogótica de 1879, marco visual inconfundível na paisagem de Santa Teresa.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1TSbPFwEEJ8Nf564mX0CxAjPW6YYa_Ssh&sz=w1000",
+      "imageHint": "mini castle",
+      "name": "Castelo do Valentim",
+      "address": "Rua Almirante Alexandrino, 42, Santa Teresa, Rio de Janeiro – RJ",
+      "neighborhood": "Santa Teresa"
+    },
+    {
+      "id": "igreja-penha",
+      "description": "Decreto n° 9.413 de 21/6/1990. Santuário icônico no topo de um rochedo, centro de uma das maiores festas religiosas e populares do subúrbio carioca.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1wcTf7GfQH_hc5-LJU67NwZIYshue9qmd&sz=w1000",
+      "imageHint": "church on hill",
+      "name": "Santuário Mariano de Nossa Senhora da Penha de França",
+      "address": "Largo da Penha, 19, Penha, Rio de Janeiro – RJ",
+      "neighborhood": "Penha"
+    },
+    {
+      "id": "escola-grecia",
+      "description": "Decreto n° 39.232 de 24/09/2014. Obra de linguagem moderna com brise-soleil e painel de azulejos abstratos, marco da arquitetura escolar na Vila da Penha.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1uoh1dhxvH5UNoY8pdTgL3fy4fBIQNEId&sz=w1000",
+      "imageHint": "modern school",
+      "name": "Escola Grécia",
+      "address": "Rua Itapiru, Vila da Penha, Rio de Janeiro – RJ",
+      "neighborhood": "Vila da Penha"
+    },
+    {
+      "id": "paroquia-bonsucesso",
+      "description": "Decreto n° 39.232 de 24/09/2014. Templo eclético com toques neogóticos e Art Déco, erguido pela comunidade local no início do século XX.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=111pZ_LwmRQVy849k-GkUgRsoQIqTGUti&sz=w1000",
+      "imageHint": "eclectic church",
+      "name": "Paróquia Nossa Senhora do Bonsucesso",
+      "address": "Praça das Nações, Bonsucesso, Rio de Janeiro – RJ",
+      "neighborhood": "Bonsucesso"
+    },
+    {
+      "id": "clube-costa-brava",
+      "description": "Decreto n° 38.311 de 19/02/2014. Obra dos arquitetos Menescal, concebido como um navio sobre as rochas da Ponta do Marisco no Joá.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1eclVUum9ZKtoTixwxrqJzPbCQdUykWT2&sz=w1000",
+      "imageHint": "modernist club",
+      "name": "Clube Costa Brava",
+      "address": "Estrada do Joá, 2900, Joá, Rio de Janeiro – RJ",
+      "neighborhood": "Joá"
+    },
+    {
+      "id": "residencia-carmen-portinho",
+      "description": "Decreto n° 35.874 de 5/07/2012. Projetada por Affonso Eduardo Reidy em 1950, é uma aula de arquitetura moderna brasileira sobre terreno inclinado.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=19dyn-7JBPRJ2aADk6YKmHR4vhaxBHCIP&sz=w1000",
+      "imageHint": "modernist architecture",
+      "name": "Residência Carmen Portinho",
+      "address": "Rua Professor Álvaro Rodrigues, Jacarepaguá, Rio de Janeiro – RJ",
+      "neighborhood": "Jacarepaguá"
+    },
+    {
+      "id": "sitio-burle-marx",
+      "description": "Decreto n° 30.936 de 4/8/2009. Laboratório botânico de Roberto Burle Marx, reunindo coleções mundiais e arquitetura colonial restaurada.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1QuhdwG4Mu8b4LtGnuffl93Wdj8fua8e4&sz=w1000",
+      "imageHint": "botanical garden",
+      "name": "Sítio Roberto Burle-Marx",
+      "address": "Estrada Roberto Burle Marx, 2019, Barra de Guaratiba, Rio de Janeiro – RJ",
+      "neighborhood": "Barra de Guaratiba"
+    },
+    {
+      "id": "casa-do-pontal",
+      "description": "Decreto n° 10.754 de 12/12/1991. Museu criado para abrigar o maior acervo de arte popular do Brasil, fruto da vida dedicada de Jacques Van de Beuque.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1qvpsIXOoO7P0UbB1R4nC7dJwDKLxmsW2&sz=w1000",
+      "imageHint": "folk art museum",
+      "name": "Casa do Pontal",
+      "address": "Estrada do Pontal, 3295, Recreio dos Bandeirantes, Rio de Janeiro – RJ",
+      "neighborhood": "Recreio dos Bandeirantes"
+    },
+    {
+      "id": "escola-menezes-vieira",
+      "description": "Decreto n° 19.342 de 27/12/2000. Prédio eclético de 1913 no Alto da Boa Vista, marcante pelas cercaduras trabalhadas e frontão monumental.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=13Ng8z2alu7Qg9mrG4aw4a-eYf_zbRzAE&sz=w1000",
+      "imageHint": "eclectic school",
+      "name": "Escola Municipal Menezes Vieira",
+      "address": "Avenida Edson Passos, Alto da Boa Vista, Rio de Janeiro – RJ",
+      "neighborhood": "Alto da Boa Vista"
+    },
+    {
+      "id": "capela-nossa-senhora-cabeca",
+      "description": "Decreto n° 24.525 de 13/8/2004. Um dos templos mais antigos do Rio (c. 1603), remanescente do antigo Engenho d’El Rey no Jardim Botânico.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1dymTtZCEWG7BGB1W1JSjLMboSPeNRV17&sz=w1000",
+      "imageHint": "old chapel",
+      "name": "Capela de Nossa Senhora da Cabeça",
+      "address": "Rua Jardim Botânico, 1008, Jardim Botânico, Rio de Janeiro – RJ",
+      "neighborhood": "Jardim Botânico"
+    },
+    {
+      "id": "portico-cemiterio",
+      "description": "Decreto n° 6.934 de 9/9/1987. Pórtico monumental em granito da segunda metade do século XIX, atribuído ao arquiteto José Maria Jacinto Rabelo.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=11s-5IXrCazFqUpeJwrXIIO7VFa58rpNu&sz=w1000",
+      "imageHint": "monumental gate",
+      "name": "Pórtico do Cemitério São João Batista",
+      "address": "Rua General Polidoro s/n, Botafogo, Rio de Janeiro – RJ",
+      "neighborhood": "Botafogo"
+    },
+    {
+      "id": "edificio-guahy",
+      "description": "Decreto n° 9.656 de 24/9/1990. Obra Art Déco de 1932 por Ricardo Buffa, com marcantes linhas retas e volumes prismáticos em pó-de-pedra.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1Mn9cBegwlzyIiXW6DxYwEmwzL4CZY_72&sz=w1000",
+      "imageHint": "art deco building",
+      "name": "Edifício Guahy",
+      "address": "Avenida Atlântica, 1936, Copacabana, Rio de Janeiro – RJ",
+      "neighborhood": "Copacabana"
+    },
+    {
+      "id": "igreja-santa-teresinha",
+      "description": "Decreto n° 14.717 de 15/4/1996. Projeto Art Déco de Arquimedes Memória com vitrais e afrescos de Carlos Oswaldo, inaugurada em 1935.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1wLGGvCg-o8myJVoDbocFetL6726I47qs&sz=w1000",
+      "imageHint": "art deco church",
+      "name": "Igreja de Santa Teresinha",
+      "address": "Rua Mariz e Barros, 354, Botafogo, Rio de Janeiro – RJ",
+      "neighborhood": "Botafogo"
+    },
+    {
+      "id": "ponte-domingos-pinto",
+      "description": "Decreto n° 7.451 de 3/3/1988. Ponte histórica da década de 1920, fundamental na ocupação e aterro da península da Urca.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1jvpnigMFbHEbB7aKgVMUrbHoeAiG4jr3&sz=w1000",
+      "imageHint": "historic bridge",
+      "name": "Ponte Domingos Fernandes Pinto",
+      "address": "Avenida João Luiz Alves, Urca, Rio de Janeiro – RJ",
+      "neighborhood": "Urca"
+    },
+    {
+      "id": "forte-duque-caxias",
+      "description": "Decreto n° 39.706 de 30/12/2014. Fortificação histórica no Morro do Leme, protegendo a entrada da Baía com arquitetura militar de relevo.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1mYkz1LrTHlEsPz-jiA5_WRufYhX0QvKB&sz=w1000",
+      "imageHint": "historic fort",
+      "name": "Forte Duque de Caxias (antigo Forte do Leme)",
+      "address": "Praça Almirante Júlio de Noronha s/n, Leme, Rio de Janeiro – RJ",
+      "neighborhood": "Leme"
+    },
+    {
+      "id": "monumento-imaculada",
+      "description": "Decreto n° 25.693 de 23/8/2005. Estátua doada pelo Vaticano e situada no centro do chafariz do Largo do Machado, marco afetivo das Laranjeiras.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1VFEFIR9Uesz5BZpO5CGSg869UOJ46CaM&sz=w1000",
+      "imageHint": "statue fountain",
+      "name": "Monumento à Nossa Senhora da Imaculada Conceição",
+      "address": "Largo do Machado, Laranjeiras, Rio de Janeiro – RJ",
+      "neighborhood": "Laranjeiras"
+    },
+    {
+      "id": "parque-guinle",
+      "description": "Lei n° 3.238 de 12/6/2001. Conjunto residencial de Lúcio Costa integrado a jardins históricos, marco fundamental do modernismo carioca.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1rDZVkXf8EZVWRIypt0GnI8TwahrotHsg&sz=w1000",
+      "imageHint": "modernist park",
+      "name": "Parque Guinle",
+      "address": "Rua Gago Coutinho, 66, Laranjeiras, Rio de Janeiro – RJ",
+      "neighborhood": "Laranjeiras"
+    },
+    {
+      "id": "paroquia-sagrada-familia",
+      "description": "Decreto n° 43.611 de 6/9/2017. Templo eclético com influência neogótica no Morro do Ouro, oferecendo vista panorâmica para a Baía de Guanabara.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=17zTIcBo7cGlpBanh-q1Hp9unnyxh8oy6&sz=w1000",
+      "imageHint": "hillside church",
+      "name": "Igreja da Paróquia da Sagrada Família",
+      "address": "Praia da Bica, 1, Ilha do Governador, Rio de Janeiro – RJ",
+      "neighborhood": "Ilha do Governador"
+    },
+    {
+      "id": "ponte-velha-galeao",
+      "description": "Decreto n° 18.995 de 5/10/2000. Construída em 1949, esta ponte foi vital para a expansão da Ilha do Governador e acesso ao Aeroporto do Galeão.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1iRnWVwp-X_mx3cUumFMNp3aBSkwBHJha&sz=w1000",
+      "imageHint": "old bridge",
+      "name": "Ponte Velha do Galeão",
+      "address": "Praia do Galeão, Ilha do Governador, Rio de Janeiro – RJ",
+      "neighborhood": "Ilha do Governador"
+    },
+    {
+      "id": "centro-luiz-gonzaga",
+      "description": "Lei n° 4.974 de 3/12/2008. Obra de Sérgio Bernardes, abriga a maior concentração de cultura nordestina fora do Nordeste brasileiro.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1dbY4yu9K35f7IzT7srJzra_PEQICMjzi&sz=w1000",
+      "imageHint": "cultural center",
+      "name": "Centro Luiz Gonzaga de Tradições Nordestinas",
+      "address": "Campo de São Cristóvão, São Cristóvão, Rio de Janeiro – RJ",
+      "neighborhood": "São Cristóvão"
+    },
+    {
+      "id": "pedregulho",
+      "description": "Decreto n° 6.383 de 19/12/1986. Conjunto habitacional ondulado de Reidy, exemplo mundial de arquitetura social e modernismo humanista.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1txIUezgS9KN7aLJmpS185nOZhWNia8H8&sz=w1000",
+      "imageHint": "modernist complex",
+      "name": "Conjunto Residencial Mendes de Moraes (Pedregulho)",
+      "address": "Rua Marechal Jardim, 75, Benfica, Rio de Janeiro – RJ",
+      "neighborhood": "Benfica"
+    },
+    {
+      "id": "centro-musica-carioca",
+      "description": "Decreto nº. 31.569 de 11/12/2009. Palacete dos anos 20 em estilo eclético com gradis Art Nouveau, atual centro de referência da música carioca.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=185rn6VDuPBQQLnO2bOsmfqOwxujkesoN&sz=w1000",
+      "imageHint": "historic palace",
+      "name": "Centro da Música Carioca Artur da Távola",
+      "address": "Rua Conde de Bonfim, 824, Tijuca, Rio de Janeiro – RJ",
+      "neighborhood": "Tijuca"
+    },
+    {
+      "id": "teatro-carlos-gomes",
+      "description": "Lei n° 568 de 20/7/1984. Prédio Art Déco de 1932 na Praça Tiradentes, palco de grandes momentos das artes cênicas do Rio de Janeiro.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1jBeFz_A_3KuaRmE56rm1uw4YBo_4qZgc&sz=w1000",
+      "imageHint": "art deco theater",
+      "name": "Teatro Carlos Gomes",
+      "address": "Praça Tiradentes, s/n, Centro, Rio de Janeiro – RJ",
+      "neighborhood": "Centro"
+    },
+    {
+      "id": "palacio-tiradentes",
+      "description": "Decreto n° 11.292 de 20/8/1992. Monumental sede legislativa de 1926, marco de ecletismo com cúpula de vidro e rica iconografia republicana.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1Q9etOI2e8r0__39KJ9G9V8mq0l6s_0Zt&sz=w1000",
+      "imageHint": "neoclassical palace",
+      "name": "Palácio Tiradentes",
+      "address": "Rua Primeiro de Março, s/n, Centro, Rio de Janeiro – RJ",
+      "neighborhood": "Centro"
+    },
+    {
+      "id": "hangar-zeppelin",
+      "description": "Decreto n° 11.703 de 24/11/1992. Único hangar preservado no mundo que serviu aos dirigíveis alemães na década de 1930.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=12P66bsBIK1OR_1k3HQ2kfNtrO2n_7tgg&sz=w1000",
+      "imageHint": "zeppelin hangar",
+      "name": "Hangar do Zeppelin",
+      "address": "Avenida Santa Cruz, Santa Cruz, Rio de Janeiro – RJ",
+      "neighborhood": "Santa Cruz"
+    },
+    {
+      "id": "officinas-engenho-dentro",
+      "description": "Decreto n° 38.976 de 25/07/2014. Maior oficina ferroviária da América Latina no século XIX, marco da revolução industrial no Rio de Janeiro.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1A63TK4y6PwdarizMlLfNAMI7z18gv1_p&sz=w1000",
+      "imageHint": "railway workshop",
+      "name": "Officinas de Locomoção do Engenho de Dentro",
+      "address": "Rua Dr. Padilha, Engenho de Dentro, Rio de Janeiro – RJ",
+      "neighborhood": "Engenho de Dentro"
+    },
+    {
+      "id": "pedra-arpoador",
+      "description": "Ponto turístico icônico do Rio de Janeiro, famoso pelo pôr do sol e pela prática do surf, localizado entre as praias de Ipanema e Copacabana.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1x82KZ8TmQG2SnTPP0XS7sqlVEoELS1uk&sz=w1000",
+      "imageHint": "sunset rock",
+      "name": "Pedra do Arpoador",
+      "address": "Praça General Osório / Avenida Francisco Bhering, Arpoador, Rio de Janeiro – RJ",
+      "neighborhood": "Arpoador"
+    },
+    {
+      "id": "chacara-algodao",
+      "description": "Decreto n° 7.313 de 29/12/1987. Vila operária preservada do final do século XIX, testemunho da habitação social ligada à indústria têxtil.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1f5EP3BQh-ZhSQPB3kseHkP-j0Bk5sxtc&sz=w1000",
+      "imageHint": "worker village",
+      "name": "Chácara do Algodão",
+      "address": "Rua Jardim Botânico, Jardim Botânico, Rio de Janeiro – RJ",
+      "neighborhood": "Jardim Botânico"
+    },
+    {
+      "id": "praca-paris",
+      "description": "Decreto n° 13.898 de 16/5/1995. Jardim de inspiração francesa projetado por Alfredo Agache, reproduzindo a elegância europeia na Glória.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1TzzLMAX2t5qOP-orL9TR1KQVmamTQgRo&sz=w1000",
+      "imageHint": "french garden",
+      "name": "Praça Paris",
+      "address": "Avenida Augusto Severo, Glória, Rio de Janeiro – RJ",
+      "neighborhood": "Glória"
+    },
+    {
+      "id": "hotel-serrador",
+      "description": "Decreto nº 41.221 de 22/01/2016. Símbolo da Cinelândia de ouro, este gigante Art Déco de 1944 foi um dos hotéis mais luxuosos da América Latina.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1v0hMT7oFnPgQzyVpcEnY4mUOG4MrMKs9&sz=w1000",
+      "imageHint": "art deco hotel",
+      "name": "Hotel Serrador",
+      "address": "Praça Floriano, 15, Centro, Rio de Janeiro – RJ",
+      "neighborhood": "Centro"
+    },
+    {
+      "id": "centro-cultural-justica",
+      "description": "Decreto n° 7.608 de 05/5/1988. Edificação monumental de 1905 com inspiração renascentista, antiga sede do Supremo Tribunal Federal.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=14Om7cu8ZHw7LHUs4Mr8ZuxuXP6RMlmI1&sz=w1000",
+      "imageHint": "renaissance palace",
+      "name": "Centro Cultural da Justiça Federal",
+      "address": "Avenida Rio Branco, 241, Centro, Rio de Janeiro – RJ",
+      "neighborhood": "Centro"
+    },
+    {
+      "id": "estacao-d-pedro-ii",
+      "description": "Principal estação ferroviária do Rio de Janeiro, marco histórico da mobilidade urbana no Brasil e símbolo da engenharia ferroviária nacional.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1EcTMtgwAFTChWtBF4u62qqUwvogi1J-z&sz=w1000",
+      "imageHint": "railway station",
+      "name": "Estação Ferroviária D. Pedro II",
+      "address": "Praça Cristiano Ottoni, s/n, Centro, Rio de Janeiro – RJ",
+      "neighborhood": "Centro"
+    },
+    {
+      "id": "hospital-cruz-vermelha",
+      "description": "Importante instituição de saúde fundada no início do século XX, com arquitetura neoclássica marcante e valor histórico social inestimável.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1pHCSQEcvf46h7OkuM62Fr4QtJO023JhE&sz=w1000",
+      "imageHint": "historic hospital",
+      "name": "Hospital da Cruz Vermelha",
+      "address": "Praça Cruz Vermelha, 12, Centro, Rio de Janeiro – RJ",
+      "neighborhood": "Centro"
+    },
+    {
+      "id": "igreja-sao-francisco-xavier",
+      "description": "Templo histórico localizado na Tijuca, representante da tradição religiosa e arquitetônica da região, com elementos clássicos preservados.",
+      "imageUrl": "https://drive.google.com/thumbnail?id=1wnjEHBGYp-eJbIwxpaE11m18zbSSGZ0o&sz=w1000",
+      "imageHint": "old church",
+      "name": "Igreja de São Francisco Xavier do Engenho Velho",
+      "address": "Rua São Francisco Xavier, 75, Tijuca, Rio de Janeiro – RJ",
+      "neighborhood": "Tijuca"
+    }
+  ]
+}

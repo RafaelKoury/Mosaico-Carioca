@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 45 10% 4%;
+    --foreground: 45 20% 98%;
+    --card: 45 10% 6%;
+    --card-foreground: 45 20% 98%;
+    --popover: 45 10% 6%;
+    --popover-foreground: 45 20% 98%;
+    --primary: 45 93% 47%;
+    --primary-foreground: 45 10% 4%;
+    --secondary: 45 10% 12%;
+    --secondary-foreground: 45 20% 98%;
+    --muted: 45 10% 12%;
+    --muted-foreground: 45 10% 65%;
+    --accent: 31 100% 36%;
+    --accent-foreground: 45 20% 98%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 45 10% 15%;
+    --input: 45 10% 15%;
+    --ring: 45 93% 47%;
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-headline;
+  }
+}
+
+.puzzle-piece {
+  backface-visibility: hidden;
+  transition: transform 0.2s ease-out;
+}
+
+.puzzle-piece.dragging {
+  opacity: 0.5;
+  transform: scale(0.95);
+  z-index: 50;
+}

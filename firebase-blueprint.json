@@ -1,0 +1,43 @@
+
+{
+  "entities": {
+    "UserAchievement": {
+      "title": "Conquista do Usuário",
+      "description": "Registro de conclusão de um quebra-cabeça por um usuário.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "ID único do usuário (Firebase Auth)."
+        },
+        "monumentId": {
+          "type": "string",
+          "description": "Identificador do monumento completado."
+        },
+        "moves": {
+          "type": "number",
+          "description": "Número de movimentos realizados."
+        },
+        "time": {
+          "type": "number",
+          "description": "Tempo gasto em segundos."
+        },
+        "timestamp": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Data e hora da conquista."
+        }
+      },
+      "required": ["monumentId", "moves", "time", "timestamp"]
+    }
+  },
+  "auth": {
+    "providers": ["google.com", "password"]
+  },
+  "firestore": {
+    "/achievements/{achievementId}": {
+      "schema": "UserAchievement",
+      "description": "Coleção global de conquistas para o ranking."
+    }
+  }
+}
